@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "2026-11-16"
+    "lastUpdated": "2026-11-23"
   },
   "agents": [
     {
@@ -11,8 +11,8 @@
         "detail": null
       },
       "ghStars": {
-        "value": 50133,
-        "detail": "Last updated: 2026-11-16"
+        "value": 50224,
+        "detail": "Last updated: 2026-11-23"
       },
       "website": {
         "value": "https://aider.chat/",
@@ -287,8 +287,8 @@
         "detail": null
       },
       "ghStars": {
-        "value": 155795,
-        "detail": "Last updated: 2026-11-16"
+        "value": 156706,
+        "detail": "Last updated: 2026-11-23"
       },
       "website": {
         "value": "https://claude.com/product/claude-code",
@@ -356,8 +356,8 @@
         "detail": null
       },
       "ghStars": {
-        "value": 71663,
-        "detail": "Last updated: 2026-11-16"
+        "value": 71827,
+        "detail": "Last updated: 2026-11-23"
       },
       "website": {
         "value": "https://cline.bot",
@@ -425,8 +425,8 @@
         "detail": null
       },
       "ghStars": {
-        "value": 36485,
-        "detail": "Last updated: 2026-11-16"
+        "value": 36538,
+        "detail": "Last updated: 2026-11-23"
       },
       "website": {
         "value": "https://www.continue.dev/",
@@ -494,8 +494,8 @@
         "detail": null
       },
       "ghStars": {
-        "value": 29098,
-        "detail": "Last updated: 2026-11-16"
+        "value": 29164,
+        "detail": "Last updated: 2026-11-23"
       },
       "website": {
         "value": "https://github.com/charmbracelet/crush",
@@ -701,8 +701,8 @@
         "detail": null
       },
       "ghStars": {
-        "value": 108851,
-        "detail": "Last updated: 2026-11-16"
+        "value": 109003,
+        "detail": "Last updated: 2026-11-23"
       },
       "website": {
         "value": "https://geminicli.com/",
@@ -908,8 +908,8 @@
         "detail": null
       },
       "ghStars": {
-        "value": 56665,
-        "detail": "Last updated: 2026-11-16"
+        "value": 56878,
+        "detail": "Last updated: 2026-11-23"
       },
       "website": {
         "value": "https://block.github.io/goose/",
@@ -1046,8 +1046,8 @@
         "detail": null
       },
       "ghStars": {
-        "value": 28004,
-        "detail": "Last updated: 2026-11-16"
+        "value": 28088,
+        "detail": "Last updated: 2026-11-23"
       },
       "website": {
         "value": "https://kilocode.ai/",
@@ -1184,8 +1184,8 @@
         "detail": null
       },
       "ghStars": {
-        "value": 5399,
-        "detail": "Last updated: 2026-11-16"
+        "value": 5457,
+        "detail": "Last updated: 2026-11-23"
       },
       "website": {
         "value": "https://docs.mistral.ai/mistral-vibe/introduction",
@@ -1252,8 +1252,8 @@
         "detail": null
       },
       "ghStars": {
-        "value": 135409,
-        "detail": "Last updated: 2026-11-16"
+        "value": 136146,
+        "detail": "Last updated: 2026-11-23"
       },
       "website": {
         "value": "https://developers.openai.com/codex/skills/",
@@ -1321,8 +1321,8 @@
         "detail": null
       },
       "ghStars": {
-        "value": 227058,
-        "detail": "Last updated: 2026-11-16"
+        "value": 228607,
+        "detail": "Last updated: 2026-11-23"
       },
       "website": {
         "value": "https://opencode.ai/",
@@ -1391,7 +1391,7 @@
       },
       "ghStars": {
         "value": 24239,
-        "detail": "Last updated: 2026-11-16"
+        "detail": "Last updated: 2026-11-23"
       },
       "website": {
         "value": "https://roocode.com",
@@ -1459,8 +1459,8 @@
         "detail": null
       },
       "ghStars": {
-        "value": 12203,
-        "detail": "Last updated: 2026-11-16"
+        "value": 12216,
+        "detail": "Last updated: 2026-11-23"
       },
       "website": {
         "value": "https://www.trae.ai",
@@ -1666,8 +1666,8 @@
         "detail": null
       },
       "ghStars": {
-        "value": 95088,
-        "detail": "Last updated: 2026-11-16"
+        "value": 95524,
+        "detail": "Last updated: 2026-11-23"
       },
       "website": {
         "value": "https://zed.dev/",
