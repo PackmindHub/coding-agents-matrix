@@ -1,5 +1,9 @@
 # Changelog
 
+## [2026-12-17]
+### Added
+- Darting added to the database
+
 ## [2026-03-31]
 ### Updated
 - OpenAI Codex: hooks detail updated to link to dedicated hooks documentation
