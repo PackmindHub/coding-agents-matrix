@@ -625,6 +625,75 @@
       "additionalInfo": "Supports Marketplace plugins bundling skills, subagents, MCP, hooks, and rules: https://cursor.com/docs/plugins"
     },
     {
+      "name": "Darting",
+      "type": "Proprietary",
+      "github": {
+        "value": null,
+        "detail": null
+      },
+      "ghStars": {
+        "value": null,
+        "detail": null
+      },
+      "website": {
+        "value": "https://darting.dev",
+        "detail": null
+      },
+      "firstRelease": {
+        "value": "2026-03",
+        "detail": "Private beta 0.1.0, 2026-03-10: https://darting.dev/changelog/"
+      },
+      "cli": {
+        "value": "no",
+        "detail": "Runs in the cloud from a web app; no CLI"
+      },
+      "dedicatedIde": {
+        "value": "no",
+        "detail": null
+      },
+      "ideExtension": {
+        "value": "no",
+        "detail": null
+      },
+      "byoLlm": {
+        "value": "yes",
+        "detail": "Your own Anthropic, OpenAI or OpenRouter API key, or a Claude Code, Codex, Antigravity, z.ai or Grok subscription: https://darting.dev/bring-your-ai/"
+      },
+      "mcpSupport": {
+        "value": "yes",
+        "detail": "Remote MCP connectors (Linear, Sentry, Notion, Supabase, Cloudflare or any https server) with approval settings: https://darting.dev/docs/integrations/"
+      },
+      "customRules": {
+        "value": "yes",
+        "detail": "Project rules live in a project knowledge base the agents read and keep current: https://darting.dev/docs/rules-and-skills/"
+      },
+      "agentsMdSupport": {
+        "value": "yes",
+        "detail": "AGENTS.md, CLAUDE.md, GEMINI.md, .cursorrules and similar files are imported into the project knowledge base: https://darting.dev/docs/rules-and-skills/"
+      },
+      "agentSkillsSupport": {
+        "value": "yes",
+        "detail": "SKILL.md from .claude/skills, .agents/skills and .cursor/skills, plus personal skills: https://darting.dev/docs/rules-and-skills/"
+      },
+      "commandsReusablePrompts": {
+        "value": "no",
+        "detail": null
+      },
+      "subagentsSupport": {
+        "value": "yes",
+        "detail": "A lead agent runs explore, coder, review and UI-driver sub-agents in parallel: https://darting.dev/docs/sub-agents/"
+      },
+      "planMode": {
+        "value": "yes",
+        "detail": "Plan cards for complex or risky work, built with one click: https://darting.dev/docs/plans-and-build/"
+      },
+      "hooks": {
+        "value": null,
+        "detail": null
+      },
+      "additionalInfo": "Cloud coding agent platform: each task runs in its own cloud sandbox with a live preview URL; agents verify UI changes in a real browser with video proof, fix CI, resolve conflicts, merge the PR and can deploy to *.darting.app. Works with GitHub, GitLab and Bitbucket."
+    },
+    {
       "name": "Factory",
       "type": "Proprietary",
       "github": {
